@@ -2,7 +2,7 @@ module github.com/Depado/soundcloud
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-resty/resty/v2 v2.17.2
